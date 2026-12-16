@@ -290,7 +290,7 @@
   "tfc.tooltip.fluid_units_and_capacity_of": "%s / %s mB av %s",
   "tfc.tooltip.less_than_one_fluid_units": "< 1 mB",
   "tfc.tooltip.farmland.mature": "§aModna",
-  "tfc.tooltip.farmland.hydration": "§1Vassinnhald: §r%s%%",
+  "tfc.tooltip.farmland.hydration": "§1Fukt: §r%s%%",
   "tfc.tooltip.farmland.hydration_too_low": " - §4For lågt! §r(>%s%%)",
   "tfc.tooltip.farmland.hydration_too_high": " - §4For høgt! §r(<%s%%)",
   "tfc.tooltip.farmland.temperature": "§4Temperatur: §r%s",
