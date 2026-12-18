@@ -299,7 +299,7 @@
   "tfc.tooltip.farmland.just_right": " - §2Godt§r",
   "tfc.tooltip.farmland.nutrients": "§b(N) Nitrogen: §r%s%%, §6(P) Fosfor: §r%s%%, §d(K) Kallium: §r%s%%",
   "tfc.tooltip.fruit_tree.done_growing": "Denne blokken er ferdig med å vekse",
-  "tfc.tooltip.fruit_tree.growing": "Denne blokken kan eventuelt vekse under gode forhold.",
+  "tfc.tooltip.fruit_tree.growing": "Denne blokken kan eventuelt vekse under gode tilhøve.",
   "tfc.tooltip.fruit_tree.sapling_wrong_month": "Feil årstid for a dyrke eit tre.",
   "tfc.tooltip.fruit_tree.sapling_splice": "Kan podast",
   "tfc.tooltip.berry_bush.not_underwater": "Må stå i vatn for å vekse!",
