@@ -228,7 +228,7 @@
   "tfc.tooltip.calendar_hour_minute_month_day_year": "%s %s %d, %04d",
   "tfc.tooltip.calendar_season": "Årstid : %s",
   "tfc.tooltip.calendar_day": "Dag : %s",
-  "tfc.tooltip.calendar_birthday": "%s sin bursdag!",
+  "tfc.tooltip.calendar_birthday": "%s sin fødselsdag!",
   "tfc.tooltip.calendar_date": "Dato : %s",
   "tfc.tooltip.climate_koppen_climate_classification": "Klima: %s",
   "tfc.tooltip.climate_average_temperature": "Gj.sn. temp: %s",
