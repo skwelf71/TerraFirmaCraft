@@ -806,7 +806,7 @@
   "tfc.enum.glassoperation.blow": "Blås",
   "tfc.enum.glassoperation.roll": "Rull",
   "tfc.enum.glassoperation.stretch": "Strekk",
-  "tfc.enum.glassoperation.pinch": "Klem",
+  "tfc.enum.glassoperation.pinch": "Klyp",
   "tfc.enum.glassoperation.flatten": "Flat",
   "tfc.enum.glassoperation.saw": "Sag",
   "tfc.enum.glassoperation.amethyst": "Ametystpulver",
