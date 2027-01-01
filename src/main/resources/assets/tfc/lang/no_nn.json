@@ -866,7 +866,7 @@
   "tfc.composter.too_many_browns": "Nok brune gjenstandar",
   "tfc.composter.green_items": "%s grøne gjenstandar",
   "tfc.composter.brown_items": "%s brune gjenstandar",
-  "tfc.chisel.cannot_place": "Den meisla steinvarianten kan ikkje liggja her",
+  "tfc.chisel.cannot_place": "Den meisla blokken får ikkje plass her",
   "tfc.chisel.no_recipe": "Denne blokken kan ikkje meislast",
   "tfc.chisel.bad_fluid": "Den meisla steinvarianten kan ikkje innehalda denne væska",
   "tfc.fishing.no_bait": "Denne fiskestongen krev agn!",
