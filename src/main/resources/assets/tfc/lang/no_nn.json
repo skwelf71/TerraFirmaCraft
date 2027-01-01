@@ -868,7 +868,7 @@
   "tfc.composter.brown_items": "%s brune gjenstandar",
   "tfc.chisel.cannot_place": "Den meisla blokken får ikkje plass her",
   "tfc.chisel.no_recipe": "Denne blokken kan ikkje meislast",
-  "tfc.chisel.bad_fluid": "Den meisla steinvarianten kan ikkje innehalda denne væska",
+  "tfc.chisel.bad_fluid": "Den meisla blokken kan ikkje innehalda denne væska",
   "tfc.fishing.no_bait": "Denne fiskestongen krev agn!",
   "tfc.fishing.pulled_too_hard": "Du drog for hardt og fisken sleit seg laus.",
   "painting.tfc.golden_field.title": "Gyllen eng",
